@@ -1,0 +1,5 @@
+# binaries
+/sitecheck
+/golang-tutorial-for-beginners
+sitecheck-*
+*.exe
