@@ -2,6 +2,8 @@
 
 Companion repo for the Elite Dev News video "Golang Tutorial for Beginners".
 
+Video: https://youtu.be/hZAPbq9zLMM
+
 `sitecheck` is a tiny command-line tool. You give it a text file with one URL
 per line, it checks every site at the same time and tells you which ones are up,
 which are down, and how long each one took:
@@ -26,15 +28,15 @@ It is about 150 lines of Go, standard library only (no `go get`), in three files
 
 ## Video
 
-| Chapter | Code |
-|---|---|
-| Install and first program | `go.mod`, `go run .`, `go build` |
-| Variables, types and the strict compiler | |
-| Slices, maps and reading a file | `check.go`: `parseURLs`, `readURLs` |
-| Structs, methods and errors | `check.go`: `Result`, `Up`, `String`, `reason` |
-| HTTP and timeouts | `check.go`: `check`, `main.go`: `http.Client{Timeout: ...}` |
-| Goroutines and WaitGroup | `check.go`: `checkAll` |
-| Tests and one binary | `check_test.go`, cross-compiling |
+| Time | Chapter | Code |
+|---|---|---|
+| 1:05 | Install and first program | `go.mod`, `go run .`, `go build` |
+| 3:15 | Variables, types and the strict compiler | |
+| 5:07 | Slices, maps and reading a file | `check.go`: `parseURLs`, `readURLs` |
+| 6:49 | Structs, methods and errors | `check.go`: `Result`, `Up`, `String`, `reason` |
+| 8:21 | HTTP and timeouts | `check.go`: `check`, `main.go`: `http.Client{Timeout: ...}` |
+| 10:02 | Goroutines and WaitGroup | `check.go`: `checkAll` |
+| 13:01 | Tests and one binary | `check_test.go`, cross-compiling |
 
 ## You need
 
